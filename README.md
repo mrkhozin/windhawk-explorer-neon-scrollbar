@@ -2,6 +2,7 @@
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Mod Version](https://img.shields.io/badge/Version-0.7-blue.svg)
+![Platform](https://img.shields.io/badge/Platform-Windows-0078D6.svg)
 ![Mod Preview](banner.png)
 > Neon scrollbar mod for Windows Explorer with configurable glow and alpha override.
 
